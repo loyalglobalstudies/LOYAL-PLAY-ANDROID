@@ -171,6 +171,21 @@ nav button.active {
   <button>Shorts</button>
 </div>
 
+
+<section style="margin:16px;padding:16px;background:#102238;border-radius:14px;">
+  <h2 style="color:#ffd45a;margin-bottom:12px;">LOYAL Hindi Voice Studio</h2>
+  <textarea id="loyalVoiceText" rows="4"
+    style="width:100%;padding:12px;border-radius:10px;background:#071426;color:white;border:1px solid #34465d;"
+    placeholder="अपना हिंदी लेक्चर यहाँ लिखें...">नमस्कार! आप सुन रहे हैं LOYAL GLOBAL STUDIES। आइए आज भारतीय राजव्यवस्था का अध्ययन करते हैं।</textarea>
+  <button onclick="generateLoyalHindiAudio(document.getElementById('loyalVoiceText').value,'LOYAL_HINDI_TEST.wav')"
+    style="margin-top:12px;padding:12px 18px;border:0;border-radius:24px;background:#ffd45a;font-weight:bold;">
+    Generate Hindi Voice WAV
+  </button>
+  <p style="color:#a9b8ca;margin-top:10px;font-size:12px;">
+    Generated audio: Music/LOYAL-POLITY-AUDIO
+  </p>
+</section>
+
 <h2 class="section-title">Recommended Videos</h2>
 
 <div class="video-grid">
@@ -212,6 +227,7 @@ nav button.active {
 </nav>
 
 
+<script src="loyal-tts.js"></script>
 <script>
 const videoInput = document.getElementById("videoFileInput");
 const videoGrid = document.querySelector(".video-grid");

@@ -1,0 +1,11 @@
+node_modules/
+android/.gradle/
+android/**/build/
+android/local.properties
+android/app/google-services.json
+.env
+.env.*
+*.jks
+*.keystore
+*.hprof
+.DS_Store
